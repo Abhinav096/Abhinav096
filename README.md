@@ -1,10 +1,16 @@
-- 👋 Hi, I’m @Abhinav096
-- 👀 I’m interested in ...Full Stack Development
-- 🌱 I’m currently learning ...Python
-- 💞️ I’m looking to collaborate on ...MY WAY
-- 📫 How to reach me ...abhinavjuneja096@gmail.com
+# Hi, I'm Abhinav 👋
 
-<!---
-Abhinav096/Abhinav096 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Student working toward becoming an AI/ML engineer. I like building things in Python.
+
+## Projects
+- [BLAZEBOT AI](https://github.com/Abhinav096/BLAZEBOT-AI): desktop assistant with voice and text input, using the Perplexity API
+- [DOOM 2.0](https://github.com/Abhinav096/DOOM-2.0): raycasting shooter built with Pygame
+
+## Skills
+Python, Pygame, Tkinter, Git , C Language , MySQL 
+
+## Currently learning
+Machine learning fundamentals
+
+## Contact
+abhinavjuneja096@gmail.com
